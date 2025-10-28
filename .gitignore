@@ -1,0 +1,4 @@
+# keep raw notes private
+vault/
+node_modules/
+.DS_Store

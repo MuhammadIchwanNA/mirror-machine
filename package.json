@@ -1,0 +1,13 @@
+{
+  "name": "mirror-machine",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "run": "node index.mjs",
+    "run:calm": "node index.mjs --tone calm",
+    "run:bold": "node index.mjs --tone bold",
+    "run:poetic": "node index.mjs --tone poetic",
+    "model:llama4": "node index.mjs --model llama4:scout",
+    "model:mini": "node index.mjs --model phi4:mini"
+  }
+}

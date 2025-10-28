@@ -1,0 +1,8 @@
+{
+  "model": "llama3",
+  "temperature": 0.6,
+  "top_p": 0.9,
+  "tone": "neutral",
+  "input": "vault/today.txt",
+  "outDir": "vault/cards"
+}
